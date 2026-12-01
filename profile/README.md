@@ -42,3 +42,4 @@
 1. Crée ton compte gratuit sur **[geoventure.fr/user/register](https://geoventure.fr/user/register)**
 2. Télécharge le **Nexus Launcher** sur **[geoventure.fr/join](https://geoventure.fr/join)**
 3. Connecte-toi et lance le jeu — Java 17, Forge 1.20.1 et les mods s'installent automatiquement.
+
